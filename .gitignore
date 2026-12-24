@@ -1,0 +1,4 @@
+/vendor/
+/.ddev/
+/.idea/
+/.phpunit.result.cache
